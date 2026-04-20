@@ -1,0 +1,287 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B100001A1B2C3D400000001 /* KeepCloneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200001A1B2C3D400000001 /* KeepCloneApp.swift */; };
+		1B100002A1B2C3D400000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200002A1B2C3D400000001 /* ContentView.swift */; };
+		1B100003A1B2C3D400000001 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200003A1B2C3D400000001 /* Note.swift */; };
+		1B100004A1B2C3D400000001 /* NotesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200004A1B2C3D400000001 /* NotesStore.swift */; };
+		1B100005A1B2C3D400000001 /* NoteCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200005A1B2C3D400000001 /* NoteCardView.swift */; };
+		1B100006A1B2C3D400000001 /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B200006A1B2C3D400000001 /* NoteEditorView.swift */; };
+		1B100007A1B2C3D400000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1B200007A1B2C3D400000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B200001A1B2C3D400000001 /* KeepCloneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepCloneApp.swift; sourceTree = "<group>"; };
+		1B200002A1B2C3D400000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1B200003A1B2C3D400000001 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		1B200004A1B2C3D400000001 /* NotesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesStore.swift; sourceTree = "<group>"; };
+		1B200005A1B2C3D400000001 /* NoteCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteCardView.swift; sourceTree = "<group>"; };
+		1B200006A1B2C3D400000001 /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorView.swift; sourceTree = "<group>"; };
+		1B200007A1B2C3D400000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B200008A1B2C3D400000001 /* KeepCloneApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeepCloneApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B300001A1B2C3D400000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B400001A1B2C3D400000001 = {
+			isa = PBXGroup;
+			children = (
+				1B400002A1B2C3D400000001 /* KeepCloneApp */,
+				1B400003A1B2C3D400000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B400002A1B2C3D400000001 /* KeepCloneApp */ = {
+			isa = PBXGroup;
+			children = (
+				1B200001A1B2C3D400000001 /* KeepCloneApp.swift */,
+				1B200002A1B2C3D400000001 /* ContentView.swift */,
+				1B200003A1B2C3D400000001 /* Note.swift */,
+				1B200004A1B2C3D400000001 /* NotesStore.swift */,
+				1B200005A1B2C3D400000001 /* NoteCardView.swift */,
+				1B200006A1B2C3D400000001 /* NoteEditorView.swift */,
+				1B200007A1B2C3D400000001 /* Assets.xcassets */,
+			);
+			path = KeepCloneApp;
+			sourceTree = "<group>";
+		};
+		1B400003A1B2C3D400000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B200008A1B2C3D400000001 /* KeepCloneApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B500001A1B2C3D400000001 /* KeepCloneApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B600002A1B2C3D400000001 /* Build configuration list for PBXNativeTarget "KeepCloneApp" */;
+			buildPhases = (
+				1B300002A1B2C3D400000001 /* Sources */,
+				1B300001A1B2C3D400000001 /* Frameworks */,
+				1B300003A1B2C3D400000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeepCloneApp;
+			productName = KeepCloneApp;
+			productReference = 1B200008A1B2C3D400000001 /* KeepCloneApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B600001A1B2C3D400000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					1B500001A1B2C3D400000001 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 1B600003A1B2C3D400000001 /* Build configuration list for PBXProject "KeepCloneApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1B400001A1B2C3D400000001;
+			productRefGroup = 1B400003A1B2C3D400000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B500001A1B2C3D400000001 /* KeepCloneApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B300003A1B2C3D400000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B100007A1B2C3D400000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B300002A1B2C3D400000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B100002A1B2C3D400000001 /* ContentView.swift in Sources */,
+				1B100006A1B2C3D400000001 /* NoteEditorView.swift in Sources */,
+				1B100005A1B2C3D400000001 /* NoteCardView.swift in Sources */,
+				1B100004A1B2C3D400000001 /* NotesStore.swift in Sources */,
+				1B100003A1B2C3D400000001 /* Note.swift in Sources */,
+				1B100001A1B2C3D400000001 /* KeepCloneApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B700001A1B2C3D400000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1B700002A1B2C3D400000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		1B700003A1B2C3D400000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KeepClone;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.faruk.KeepCloneApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1B700004A1B2C3D400000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KeepClone;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.faruk.KeepCloneApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B600002A1B2C3D400000001 /* Build configuration list for PBXNativeTarget "KeepCloneApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B700003A1B2C3D400000001 /* Debug */,
+				1B700004A1B2C3D400000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B600003A1B2C3D400000001 /* Build configuration list for PBXProject "KeepCloneApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B700001A1B2C3D400000001 /* Debug */,
+				1B700002A1B2C3D400000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B600001A1B2C3D400000001 /* Project object */;
+}
